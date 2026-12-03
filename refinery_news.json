@@ -1,0 +1,195 @@
+{
+  "_source": "Curated from public news, company releases and agency notices. Summaries are RefineVal's own wording; follow the links for the original reporting. Compiled Dec 3, 2026.",
+  "as_of": "2026-12-03",
+  "types": {
+    "econ": "Economic (external) obsolescence",
+    "func": "Functional / physical",
+    "offset": "Offsetting signal",
+    "deal": "Transaction evidence"
+  },
+  "items": [
+    {
+      "date": "2026-11-03", "region": "2", "type": "deal",
+      "title": "Marathon sells its St. Paul Park and Mandan refineries to CVR for $4.2B",
+      "summary": "MPC and MPLX agreed to sell the 105 kb/d St. Paul Park (MN) and 72 kb/d Mandan (ND) refineries plus related midstream to CVR Energy. MPC gets $3.45B for the refining assets, excluding inventory, and plans to reinvest mainly on the Gulf Coast. CVR says the two plants (average NCI about 7.8) earned more than $1.1B of EBITDA in the first nine months of 2026.",
+      "valuation": "About $19,500 per b/cd for the refining assets, struck at a peak-margin quarter. A useful upper bound for inland, mid-complexity plants; normalise for the 2026 margin spike before using it as a comp.",
+      "sites": ["ST PAUL PARK REFINING CO LLC|SAINT PAUL", "TESORO REFINING & MARKETING CO|MANDAN", "MARATHON PETROLEUM CO LP|GALVESTON BAY"],
+      "sources": [{"name": "MPC / MPLX release (PR Newswire)", "url": "https://finviz.com/news/413992/marathon-petroleum-corp-to-divest-minnesota-and-north-dakota-refineries-mplx-lp-to-divest-related-midstream-assets"},
+                  {"name": "Oil & Gas Journal", "url": "https://ogj.com/general-interest/companies/news/55416182/cvr-energy-to-acquire-midcontinent-refineries-from-marathon-petroleum-in-42-billion-deal"}]
+    },
+    {
+      "date": "2026-10-30", "region": "3", "type": "deal",
+      "title": "Valero buys the idled LyondellBasell Houston refinery for $320.5M and plans a 2027 restart",
+      "summary": "LyondellBasell stopped running crude at the 264 kb/d Houston plant in early 2025 after failed sale attempts. Valero is buying the 700-acre site, with 13.5 MMbbl of storage, docks, rail and truck racks, and plans to restart 165 kb/d of light sweet crude capacity by year-end 2027, with heavy sour processing as a later option (the old heavy-crude unit was demolished). Analysts put the total restart bill near $1B.",
+      "valuation": "Roughly $1,200 per b/d of former capacity for a shut, partly demolished site, before restart capital. Shows what a closed Gulf Coast refinery with good logistics is worth; also a signal that Gulf Coast economic obsolescence is easing.",
+      "sites": ["VALERO REFINING CO TEXAS LP|HOUSTON"],
+      "sources": [{"name": "Argus", "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2897922-valero-to-buy-restart-idled-houston-oil-refinery"},
+                  {"name": "Oil & Gas Journal", "url": "https://www.ogj.com/general-interest/companies/news/55415528/valero-to-acquire-former-lyondellbasell-houston-oil-refinery-restart-165000-b-d-by-end-2027"},
+                  {"name": "Hydrocarbon Processing (restart cost)", "url": "https://hydrocarbonprocessing.com/news/2026/11/houston-refinery-restart-tests-trumps-push-to-boost-us-fuel-output/"}]
+    },
+    {
+      "date": "2026-10-23", "region": "5CA", "type": "econ",
+      "title": "Valero says it will not restart Benicia",
+      "summary": "Benicia's crude unit was idled in February 2026 and fuel production ended by April. In October Valero said it does not plan to restart the 145 kb/d refinery, calling the West Coast a tough place to operate. Valero keeps supplying Northern California with imported gasoline.",
+      "valuation": "The clearest current case of external obsolescence: a complex refinery closed for regulatory and market reasons, not physical condition. California refineries still operating carry the same exposure.",
+      "sites": ["VALERO REFINING CO CALIFORNIA|BENICIA"],
+      "sources": [{"name": "Argus", "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2897922-valero-to-buy-restart-idled-houston-oil-refinery"},
+                  {"name": "Bloomberg Law", "url": "https://news.bloomberglaw.com/environment-and-energy/valero-california-refinery-idles-all-units-ahead-of-closure"}]
+    },
+    {
+      "date": "2026-11-15", "region": "US", "type": "econ",
+      "title": "Gasoline margins collapse while diesel holds",
+      "summary": "US refiners pushed diesel and jet yields through 2026, yet still made enough gasoline to drive gasoline margins near zero and lift inventories above the five-year average. Diesel cracks eased from a record of about $118 to around $80/bbl. Kpler expects US gasoline demand to fall about 125 kb/d in 2026.",
+      "valuation": "Supports a demand-side external obsolescence argument for gasoline-heavy (FCC-centred) configurations, even inside a strong overall margin year.",
+      "sites": [],
+      "sources": [{"name": "OilPrice.com", "url": "https://oilprice.com/Energy/Crude-Oil/Americas-Refiners-Drowned-Their-Own-Gasoline-Windfall.html"},
+                  {"name": "Kpler", "url": "https://www.kpler.com/pt/blog/weak-demand-strong-runs-us-refiners-answer-the-global-product-call"}]
+    },
+    {
+      "date": "2026-11-10", "region": "US", "type": "offset",
+      "title": "Lost US capacity is not coming back, analysts say",
+      "summary": "About 630 kb/d of US refining capacity closed between 2019 and 2025. EIA expects capacity to stay constrained in 2026 and 2027, while Europe relies more on imports and Asian export growth is uncertain, leaving US refiners as marginal suppliers to the world.",
+      "valuation": "A tighter system helps the refineries that remain; it argues against heavy external obsolescence for well-placed Gulf Coast plants.",
+      "sites": [],
+      "sources": [{"name": "CME Group / PVM", "url": "https://www.cmegroup.com/newsletters/wti-insights-by-pvm/wti-insights-by-pvm-2026-11-10.html"}]
+    },
+    {
+      "date": "2026-10-27", "region": "US", "type": "offset",
+      "title": "Q3 2026 refining margins triple on the Iran war",
+      "summary": "Refiners ran near capacity in the third quarter. Valero's refining margin rose to $37.55/bbl from $12.21 a year earlier, and Marathon reported $45.70/bbl. CERA expects margins to stay above normal into 2027, easing only as Strait of Hormuz flows recover.",
+      "valuation": "Lifts the five-year average crack that feeds the income approach for 2027 lien dates. Treat 2026 as an outlier year when normalising.",
+      "sites": [],
+      "sources": [{"name": "Argus", "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2898859-us-plants-run-hard-margins-triple"},
+                  {"name": "S&P Global (CERA)", "url": "https://www.spglobal.com/energy/en/news-research/latest-news/refined-products/042926-north-american-fuel-exports-surge-as-hormuz-closure-reshapes-global-trade-cera"}]
+    },
+    {
+      "date": "2026-10-13", "region": "US", "type": "econ",
+      "title": "EPA proposes reallocating 100% of 2025 small-refinery exemptions",
+      "summary": "After setting record 2026–27 Renewable Fuel Standard volumes in March with 70% reallocation of 2023–25 exemptions, EPA proposed adding back all of the 2025 exempted volumes. Larger refiners carry the reallocated obligation through higher RIN purchases.",
+      "valuation": "RIN compliance is an external cost that falls hardest on merchant refiners without blending; consider it in opex or as external obsolescence.",
+      "sites": [],
+      "sources": [{"name": "EPA news release", "url": "https://www.epa.gov/node/301440"},
+                  {"name": "EPA final Set 2 rule", "url": "https://www.epa.gov/renewable-fuel-standard/final-renewable-fuel-standards-2026-and-2027"}]
+    },
+    {
+      "date": "2026-08-11", "region": "5CA", "type": "econ",
+      "title": "Western Gateway pipeline reaches FID: Gulf Coast fuel to Arizona and California",
+      "summary": "Phillips 66, Kinder Morgan and HF Sinclair took a final investment decision on a roughly 900-mile new line from Borger, Texas, to Phoenix, plus a reversed SFPP West Line into California. Capacity is up to 200 kb/d, with service targeted around 2029.",
+      "valuation": "New competition for California and Arizona refiners once running (external obsolescence for in-state plants); a positive for Borger and Gulf Coast supply points.",
+      "sites": ["WRB REFINING LP|BORGER", "CHEVRON USA INC|EL SEGUNDO", "TESORO REFINING & MARKETING CO|CARSON"],
+      "sources": [{"name": "Kinder Morgan project page", "url": "https://www.kindermorgan.com/Operations/Projects/Bridge-project-ce9c9ce67ec33ffbfbcab9b6bda44917"},
+                  {"name": "E&E News", "url": "https://www.eenews.net/articles/fuel-companies-fund-proposal-for-first-pipeline-carrying-gasoline-into-california/"}]
+    },
+    {
+      "date": "2026-07-30", "region": "US", "type": "offset",
+      "title": "White House courts investors to reopen idled refineries",
+      "summary": "With gasoline above $4, the administration has talked with potential investors about restarting shut refineries from California to St. Croix, putting the former Limetree Bay plant on a short list. No deals have been announced.",
+      "valuation": "Policy support for capacity; restart hurdles (permits, equipment, financing) remain large, so treat as sentiment rather than value.",
+      "sites": [],
+      "sources": [{"name": "E&E News", "url": "https://www.eenews.net/articles/refinery-makeover-white-house-hopes-to-attract-private-investors-for-defunct-fuel-factories/"}]
+    },
+    {
+      "date": "2026-05-15", "region": "5CA", "type": "func",
+      "title": "PBF Martinez back at full rates after a 14-month rebuild",
+      "summary": "The February 2025 fire left Martinez at 85–105 kb/d for more than a year while damaged units were rebuilt; full operations resumed in May 2026. PBF says insurance covers most of the cost beyond $30M of deductibles and retentions.",
+      "valuation": "Curable physical damage: deduct cost to cure and lost income for a lien date that falls during the outage, not permanent obsolescence.",
+      "sites": ["MARTINEZ REFINING CO LLC|MARTINEZ"],
+      "sources": [{"name": "Zacks", "url": "https://zacks.com/stock/news/3015898/will-martinez-refinery-restart-strengthen-pbf-energy-s-cash-flow"},
+                  {"name": "PBF guidance release", "url": "https://investors.pbfenergy.com/news/news-details/2026/PBF-Energy-Provides-Update-on-Martinez-Refinery-Operations-and-Issues-2026-Annual-Guidance-Information/default.aspx"}]
+    },
+    {
+      "date": "2026-03-27", "region": "US", "type": "econ",
+      "title": "EPA sets record RFS volumes for 2026–27",
+      "summary": "The final 'Set 2' rule set the highest renewable fuel obligations in the program's history (25.82 billion RINs in 2026, 25.98 billion in 2027) and reallocated 70% of 2023–25 small-refinery exemptions to obligated parties.",
+      "valuation": "Higher compliance cost for refiners without blending or renewable assets; supports an external cost adjustment.",
+      "sites": [],
+      "sources": [{"name": "EPA", "url": "https://www.epa.gov/renewable-fuel-standard/final-renewable-fuel-standards-2026-and-2027"},
+                  {"name": "Beveridge & Diamond", "url": "https://www.bdlaw.com/transactions-due-diligence/publications/epa-finalizes-record-high-2026-2027-renewable-fuel-standard-volume-obligations/"}]
+    },
+    {
+      "date": "2026-03-12", "region": "3", "type": "offset",
+      "title": "America First Refining (Brownsville) revived with Reliance backing",
+      "summary": "The long-planned Brownsville refinery, renamed America First Refining, is pitched as a 165 kb/d plant built to run US shale crude. Industrial Info rates the roughly $5B project low-probability, with completion no earlier than 2029.",
+      "valuation": "If built, new light-sweet capacity competes with existing Gulf Coast plants; for now a weak signal.",
+      "sites": [],
+      "sources": [{"name": "Industrial Info Resources", "url": "https://www.industrialinfo.com/iirenergy/industry-news/article/proposed-refinery-in-texas-could-run-us-crude--354688"},
+                  {"name": "Inside Climate News", "url": "https://insideclimatenews.org/news/12032026/trump-brownsville-texas-oil-refinery/"}]
+    },
+    {
+      "date": "2026-02-11", "region": "5CA", "type": "econ",
+      "title": "Stanford study: why California refineries are closing",
+      "summary": "Stanford researchers presented the state Senate with an analysis of the forces behind California closures: falling in-state demand and crude supply, high operating and compliance costs, and import competition.",
+      "valuation": "A citable third-party source for external obsolescence in California appraisals.",
+      "sites": [],
+      "sources": [{"name": "CA Senate (Stanford CEPP paper)", "url": "https://senv.senate.ca.gov/system/files/2026-02/supplemental-background-why-california-refineries-are-closing-stanford-cepp.pdf"}]
+    },
+    {
+      "date": "2026-01-09", "region": "US", "type": "econ",
+      "title": "US refining capacity falls for a second year",
+      "summary": "EIA's capacity report shows operable crude distillation capacity of 19.117 MMb/sd on Jan 1, 2026, down from 19.398 a year earlier, after the LyondellBasell Houston and Phillips 66 Los Angeles shutdowns and no additions.",
+      "valuation": "Capacity exits are the market's own verdict on the weakest plants; cite when supporting closure-risk adjustments.",
+      "sites": [],
+      "sources": [{"name": "OPIS", "url": "https://www.opis.com/resources/energy-market-news-from-opis/us-total-refining-capacity-down-again-in-2025-after-two-refinery-shutdowns-eia/"}]
+    },
+    {
+      "date": "2026-01-02", "region": "1", "type": "econ",
+      "title": "Dangote and Dos Bocas reshape Atlantic Basin gasoline trade",
+      "summary": "Nigeria's 650 kb/d Dangote refinery sent its first gasoline to the US East Coast in 2025, and Nigerian product exports reached about 561 kb/d in Q2 2026. Gulf Coast traders expect Dangote and Mexico's 340 kb/d Dos Bocas to compete with US exports to Latin America and West Africa.",
+      "valuation": "New import competition for East Coast refiners and lost export outlets for Gulf Coast gasoline: an external factor for PADD 1 and gasoline-long PADD 3 plants.",
+      "sites": ["PAULSBORO REFINING CO LLC|PAULSBORO", "DELAWARE CITY REFINING CO LLC|DELAWARE CITY", "MONROE ENERGY LLC|TRAINER"],
+      "sources": [{"name": "OPIS 2026 preview", "url": "https://www.opis.com/resources/energy-market-news-from-opis/2026-preview-dangote-dos-bocas-impacts-eyed-in-gulf-coast-gasoline-market"},
+                  {"name": "Oil & Gas Journal", "url": "https://www.ogj.com/general-interest/economics-markets/news/55400546/dangote-refinery-boosts-nigerias-petroleum-product-exports"}]
+    },
+    {
+      "date": "2025-10-29", "region": "2", "type": "func",
+      "title": "CVR switches its Wynnewood renewable diesel unit back to crude",
+      "summary": "With poor renewable diesel margins and a large small-refinery exemption, CVR said it would convert the 5.2 kb/d renewable diesel unit at Wynnewood back to crude processing.",
+      "valuation": "Renewable conversions are not a guaranteed second life for refinery equipment; weigh before treating conversion value as a floor.",
+      "sites": ["CVR REFINING WYN LLC|WYNNEWOOD"],
+      "sources": [{"name": "Argus", "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2748364-cvr-to-pivot-biofuel-unit-back-to-crude-update"}]
+    },
+    {
+      "date": "2025-10-17", "region": "5CA", "type": "econ",
+      "title": "Phillips 66 ends crude processing in Los Angeles",
+      "summary": "Phillips 66 shut its 139 kb/d Los Angeles refinery (Carson and Wilmington) in October 2025, citing doubts about long-term viability. With Benicia, about a fifth of California's refining capacity is gone.",
+      "valuation": "Closure of a functioning plant for market reasons: direct evidence of external obsolescence in Southern California.",
+      "sites": [],
+      "sources": [{"name": "S&P Global", "url": "https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/092926-vote-could-spur-moderate-california-energy-policies-amid-transition-analysts"},
+                  {"name": "Argus", "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2679266-valero-benicia-refinery-closure-latest-calif-challenge"}]
+    },
+    {
+      "date": "2025-10-02", "region": "5CA", "type": "func",
+      "title": "Chevron El Segundo fire traced to a piping failure",
+      "summary": "A fire in the Isomax jet fuel unit cut El Segundo's rates for weeks. The refinery's incident report attributes the loss of containment to a failure in process piping and calls for thickness checks on active and inactive lines before restart.",
+      "valuation": "Age-related mechanical integrity issues: a physical deterioration and maintenance capex question for older California plants.",
+      "sites": ["CHEVRON USA INC|EL SEGUNDO"],
+      "sources": [{"name": "El Segundo incident report", "url": "https://www.elsegundopd.gov/home/showpublisheddocument/12645/639106229898170000"},
+                  {"name": "Reuters via AOL", "url": "https://www.aol.com/articles/chevrons-los-angeles-refinery-down-163924027.html"}]
+    },
+    {
+      "date": "2025-08-29", "region": "5CA", "type": "offset",
+      "title": "California pauses the refiner margin cap for five years",
+      "summary": "The Energy Commission voted 3-0 not to set a maximum gross refining margin or penalty for at least five years, after the Phillips 66 and Benicia closures raised supply worries. Resupply and minimum-inventory rules are still being developed.",
+      "valuation": "Removes one regulatory threat to California margins for now; the inventory and resupply rules remain an open cost risk.",
+      "sites": [],
+      "sources": [{"name": "Argus", "url": "https://www.argusmedia.com/es/news-and-insights/latest-market-news/2726702-california-pauses-refiner-margin-cap-5-years"}]
+    },
+    {
+      "date": "2025-04-16", "region": "5CA", "type": "econ",
+      "title": "Valero writes down Benicia and Wilmington by $1.1B",
+      "summary": "Alongside the Benicia closure notice, Valero booked a $1.1B pre-tax impairment on its two California refineries and said it is evaluating strategic alternatives for the remaining Wilmington plant.",
+      "valuation": "An owner's own impairment is strong evidence that book and replacement-cost values overstate market value in California.",
+      "sites": ["VALERO REFINING CO CALIFORNIA|BENICIA", "ULTRAMAR INC|WILMINGTON REFINERY"],
+      "sources": [{"name": "Valero release (Business Wire)", "url": "https://secure.businesswire.com/news/home/20250415977846/en/Valero-Announces-Notice-to-the-California-Energy-Commission-Regarding-its-Benicia-California-Refinery"}]
+    },
+    {
+      "date": "2025-02-28", "region": "3", "type": "econ",
+      "title": "LyondellBasell shuts its Houston refinery after failed sales",
+      "summary": "The 100-year-old, 264 kb/d Houston Ship Channel refinery stopped running crude in early 2025 after two attempts to sell it failed, removing one of the larger Gulf Coast plants.",
+      "valuation": "A closure on the Gulf Coast despite good logistics; see the October 2026 Valero purchase for what the site later sold for.",
+      "sites": [],
+      "sources": [{"name": "OPIS", "url": "https://www.opis.com/resources/energy-market-news-from-opis/us-total-refining-capacity-down-again-in-2025-after-two-refinery-shutdowns-eia/"},
+                  {"name": "Oil & Gas Journal", "url": "https://www.ogj.com/refining-processing/refining/operations/article/55336515/us-european-refiners-maintain-capacity-cutting-efforts"}]
+    }
+  ]
+}
