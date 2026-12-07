@@ -1,6 +1,7 @@
 {
   "_source": "Curated from public news, company releases and agency notices. Summaries are RefineVal's own wording; follow the links for the original reporting. Compiled Dec 3, 2026.",
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-07",
+  "last_added": 1,
   "types": {
     "econ": "Economic (external) obsolescence",
     "func": "Functional / physical",
@@ -8,6 +9,7 @@
     "deal": "Transaction evidence"
   },
   "items": [
+    {"date": "2026-12-03", "region": "US", "type": "offset", "title": "Strong distillate margins expected to carry into 2027", "summary": "Goldman Sachs expects diesel and jet cracks to stay around $30-$50/bbl into 2027 under all of its scenarios, including a de-escalation in the Middle East, against a typical $15-$17. S&P Global CERA sees US refinery utilisation near 95% in Q4 2026, the highest for the season since 1997, and says 16 US and European plants have pushed turnarounds into 2027. Morningstar DBRS, citing EIA data on distillate stocks at their lowest since 2021, rates the outlook for North American refiners stable to positive while expecting margins to compress as supply normalises.", "valuation": "Supports above-normal income assumptions for 2027 lien dates, especially for distillate-heavy plants; deferred maintenance also means higher near-term turnaround spending and outage risk, which bears on functional condition.", "sites": [], "sources": [{"name": "S&P Global (Goldman Sachs, CERA)", "url": "https://www.spglobal.com/energy/en/news-research/latest-news/refined-products/120326-goldman-sachs-sees-diesel-jet-cracks-staying-elevated-into-2027-as-china-limits-exports"}, {"name": "Oil & Gas Journal (Morningstar DBRS)", "url": "https://www.ogj.com/general-interest/economics-markets/news/55422138/north-american-refiners-benefit-from-strong-margins-as-distillate-markets-remain-tight"}]},
     {
       "date": "2026-11-03", "region": "2", "type": "deal",
       "title": "Marathon sells its St. Paul Park and Mandan refineries to CVR for $4.2B",
